@@ -1,0 +1,213 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+.header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #8cb8a3;
+  background-color: rgb(255, 251, 251);
+  color: #1a7247;
+}
+/*mobile*/
+
+.header-text{
+  font-size: 13px;
+  text-align: center;
+  padding-inline: 20px;
+  padding-top: 17px;
+  padding-bottom: 12px;
+  font-weight: 300;
+  line-height: 1.5;
+}
+.header-price{
+  font-weight: 400;
+  font-style: italic;
+  padding-top: 10px;
+}
+.main{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #8cb8a3;
+  background-color: #1a7247;
+  color: white;
+  margin-bottom: 20px;
+}
+.section-one{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #8cb8a3;
+
+}
+.main-first-text{
+  font-size: 12px;
+  font-weight: 300;
+  font-style: italic;
+  padding: 20px;
+  text-align: center;
+}
+.section-first-text{
+  font-size: 13px;
+  font-weight: 300;
+  font-style: italic;
+  padding: 20px;
+  text-align: center;
+}
+.section{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #8cb8a3;
+  color: red;
+  background-color: white;
+}
+.footer{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #1a7247;
+  background-color: white;
+  margin-bottom: 5px;
+  border-bottom: 1px solid #8cb8a3;
+}
+.footer-first-text{
+  font-size: 13px;
+  font-weight: 300;
+  font-style: italic;
+  padding: 20px;
+  text-align: center;
+}
+.section-text{
+  font-style: oblique;
+}
+.for-you-text{
+  font-style: oblique;
+}
+.img-container{
+  width: 230px;
+  padding: 20px;
+  margin-block: 10px;
+  margin-inline: 5px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #8cb8a3;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.about{
+  border-bottom: 1px solid #8cb8a3;
+}
+.about-text-container{
+  font-size: 13px;
+  padding: 15px;
+  font-weight: 400;
+  border-bottom: 1px solid #8cb8a3;
+  color: #1a7247;
+}
+.text-container{
+  padding: 15px;
+  font-size: 11px;
+  color: #1a7247;
+  font-weight: 300;
+}
+.text-container p{
+  margin-block: 15px;
+  font-size: 14px;
+}
+.premium-text{
+  font-weight: 400;
+}
+.quality-text{
+  font-weight: 400;
+}
+.siwi-name{
+  font-weight: 400;
+}
+.amazon-text{
+  font-weight: 500;
+  text-decoration: underline;
+}
+/*
+.img-container:hover{
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  cursor: pointer;
+}
+.img-container:active{
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 3px 10px 0 rgba(0, 0, 0, 0.19);
+}
+  */
+.image{
+  width: 100%;
+  height: auto;
+  align-self: center;
+}
+/*tablet*/
+@media (min-width: 600px) {
+  .section-one{
+    flex-direction: row;
+  }
+  .header-text{
+    font-size: 22px;
+    padding: 30px;
+  }
+  .main-first-text{
+    font-size: 16px;
+  }
+  .section-first-text{
+    font-size: 16px;
+  }
+  .footer-first-text{
+    font-size: 16px;
+  }
+  .img-container{
+    width: 200px;
+  }
+}
+@media (min-width: 950px) {
+  .section-one{
+    flex-direction: row;
+  }
+  .header-text{
+    font-size: 30px;
+    font-family: 'Montserrat';
+    padding: 30px;
+  }
+  .main-first-text{
+    font-size: 20px;
+  }
+  .section-first-text{
+    font-size: 20px;
+  }
+  .footer-first-text{
+    font-size: 20px;
+  }
+  .img-container{
+    width: 220px;
+  }
+}
+a{
+  color: #1a7247;
+  text-decoration: none;
+}
+.whatsapp-text{
+  font-weight: 400;
+}   
+a:hover{
+  color: #084F2D;
+  cursor: pointer;
+}
+a:active{
+  color: #074125;
+}
+a:visited{
+  color: #208152;
+}
